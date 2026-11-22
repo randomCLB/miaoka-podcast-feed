@@ -396,6 +396,14 @@
       "audio_url": "https://randomclb.github.io/miaoka-podcast-feed/media/episode-327-en/ep327-audio.mp3",
       "cover_url": "https://randomclb.github.io/miaoka-podcast-feed/media/episode-327-en/ep327-cover.png",
       "audio_bytes": 8095175
+    },
+    {
+      "episode_number": "328",
+      "guid": "meowcast-en-328",
+      "title": "The Cheese Doctors and the Case of the Wrong Mold | Ep. 328",
+      "audio_url": "https://randomclb.github.io/miaoka-podcast-feed/media/episode-328-en/ep328-audio.mp3",
+      "cover_url": "https://randomclb.github.io/miaoka-podcast-feed/media/episode-328-en/ep328-cover.png",
+      "audio_bytes": 7461107
     }
   ],
   "host_dir": "/Volumes/ORICO2T/podcast data/pepline upload/miaoka-podcast-feed",
@@ -661,5 +669,5 @@
   "skipped_archived_records": [
     "299"
   ],
-  "episode_count": 31
+  "episode_count": 32
 }
