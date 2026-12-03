@@ -404,6 +404,14 @@
       "audio_url": "https://randomclb.github.io/miaoka-podcast-feed/media/episode-328-en/ep328-audio.mp3",
       "cover_url": "https://randomclb.github.io/miaoka-podcast-feed/media/episode-328-en/ep328-cover.png",
       "audio_bytes": 7461107
+    },
+    {
+      "episode_number": "330",
+      "guid": "meowcast-en-330",
+      "title": "Seabirds Hear Ships off the Map (Ep. 330)",
+      "audio_url": "https://randomclb.github.io/miaoka-podcast-feed/media/episode-330-en/ep330-audio.mp3",
+      "cover_url": "https://randomclb.github.io/miaoka-podcast-feed/media/episode-330-en/ep330-cover.png",
+      "audio_bytes": 5596415
     }
   ],
   "host_dir": "/Volumes/ORICO2T/podcast data/pepline upload/miaoka-podcast-feed",
@@ -669,5 +677,5 @@
   "skipped_archived_records": [
     "299"
   ],
-  "episode_count": 32
+  "episode_count": 33
 }
