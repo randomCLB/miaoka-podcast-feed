@@ -412,6 +412,14 @@
       "audio_url": "https://randomclb.github.io/miaoka-podcast-feed/media/episode-330-en/ep330-audio.mp3",
       "cover_url": "https://randomclb.github.io/miaoka-podcast-feed/media/episode-330-en/ep330-cover.png",
       "audio_bytes": 5596415
+    },
+    {
+      "episode_number": "331",
+      "guid": "meowcast-en-331",
+      "title": "What New Research Says About Easing Carsickness (Ep. 331)",
+      "audio_url": "https://randomclb.github.io/miaoka-podcast-feed/media/episode-331-en/ep331-audio.mp3",
+      "cover_url": "https://randomclb.github.io/miaoka-podcast-feed/media/episode-331-en/ep331-cover.png",
+      "audio_bytes": 6746363
     }
   ],
   "host_dir": "/Volumes/ORICO2T/podcast data/pepline upload/miaoka-podcast-feed",
@@ -677,5 +685,5 @@
   "skipped_archived_records": [
     "299"
   ],
-  "episode_count": 33
+  "episode_count": 34
 }
