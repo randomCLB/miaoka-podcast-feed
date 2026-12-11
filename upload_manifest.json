@@ -428,6 +428,14 @@
       "audio_url": "https://randomclb.github.io/miaoka-podcast-feed/media/episode-333-en/ep333-audio.mp3",
       "cover_url": "https://randomclb.github.io/miaoka-podcast-feed/media/episode-333-en/ep333-cover.png",
       "audio_bytes": 9555191
+    },
+    {
+      "episode_number": "334",
+      "guid": "meowcast-en-334",
+      "title": "The Dough Rose. The Loaf Stayed Flat | Ep. 334",
+      "audio_url": "https://randomclb.github.io/miaoka-podcast-feed/media/episode-334-en/ep334-audio.mp3",
+      "cover_url": "https://randomclb.github.io/miaoka-podcast-feed/media/episode-334-en/ep334-cover.png",
+      "audio_bytes": 9025487
     }
   ],
   "host_dir": "/Volumes/ORICO2T/podcast data/pepline upload/miaoka-podcast-feed",
@@ -693,5 +701,5 @@
   "skipped_archived_records": [
     "299"
   ],
-  "episode_count": 35
+  "episode_count": 36
 }
