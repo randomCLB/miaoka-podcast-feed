@@ -436,6 +436,14 @@
       "audio_url": "https://randomclb.github.io/miaoka-podcast-feed/media/episode-334-en/ep334-audio.mp3",
       "cover_url": "https://randomclb.github.io/miaoka-podcast-feed/media/episode-334-en/ep334-cover.png",
       "audio_bytes": 9025487
+    },
+    {
+      "episode_number": "336",
+      "guid": "meowcast-en-336",
+      "title": "Can You Resist Looking Up? | Meowcast 336",
+      "audio_url": "https://randomclb.github.io/miaoka-podcast-feed/media/episode-336-en/ep336-audio.mp3",
+      "cover_url": "https://randomclb.github.io/miaoka-podcast-feed/media/episode-336-en/ep336-cover.png",
+      "audio_bytes": 11262815
     }
   ],
   "host_dir": "/Volumes/ORICO2T/podcast data/pepline upload/miaoka-podcast-feed",
@@ -701,5 +709,5 @@
   "skipped_archived_records": [
     "299"
   ],
-  "episode_count": 36
+  "episode_count": 37
 }
