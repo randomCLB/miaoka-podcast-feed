@@ -444,6 +444,14 @@
       "audio_url": "https://randomclb.github.io/miaoka-podcast-feed/media/episode-336-en/ep336-audio.mp3",
       "cover_url": "https://randomclb.github.io/miaoka-podcast-feed/media/episode-336-en/ep336-cover.png",
       "audio_bytes": 11262815
+    },
+    {
+      "episode_number": "337",
+      "guid": "meowcast-en-337",
+      "title": "Where Did the Bathroom Virus Go? | Meowcast 337",
+      "audio_url": "https://randomclb.github.io/miaoka-podcast-feed/media/episode-337-en/ep337-audio.mp3",
+      "cover_url": "https://randomclb.github.io/miaoka-podcast-feed/media/episode-337-en/ep337-cover.png",
+      "audio_bytes": 3619295
     }
   ],
   "host_dir": "/Volumes/ORICO2T/podcast data/pepline upload/miaoka-podcast-feed",
@@ -709,5 +717,5 @@
   "skipped_archived_records": [
     "299"
   ],
-  "episode_count": 37
+  "episode_count": 38
 }
